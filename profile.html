@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="prac.css">
+    <link rel="stylesheet" href="prof.css">
+<title>Профиль</title>
+</head>
+<body>
+    <header class="top">
+        <a href="index.html">
+            <img src="i (40).jpg" alt="Логотип">
+            <img src="naz.png" alt="Название">
+        </a>
+        <nav class="b">
+            <input type="checkbox" id="menu" class="menu">
+            <label for="menu" class="menu_i">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="menu_l">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="chek.html">Онлайн оценка</a></li>
+                <li><a href="history.html">История сделок</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="profile-container">
+        <div class="avatar-block">
+            <img src="icon.png" alt="иконка профиля">
+        </div>
+        <h1 class="username" >Габрелян Артём</h1>
+        <hr class="divider">
+        <div class="registration-block" id="reg-block">
+            <h2 class="form-title">Присоединиться</h2>
+            <form>
+                <div class="form-group no-validation">
+            <label for="userPhone">Номер телефона:</label>
+            <input type="tel" id="userPhone" class="form-input" required placeholder="+7 (999) 999-99-99" maxlength="18">
+                </div>
+                <div class="input-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" >
+                </div>
+
+                <button type="submit" class="btn-submit">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+    <footer>
+        <div class="pz">
+            <p>Студент: Габрелян.А.А</p>
+            <p>Телефон: +7 (905) 888-18-30</p>
+        </div>
+        <div class="clock">
+            <span id="clock-time">00:00:00</span>
+        </div>
+        <div class="vis">
+            Вы посетили наш сайт: <strong id="count">0</strong> раз(а)
+        </div>
+    </footer>
+    
+    
+<script src="clock.js"></script>
+<script src="scet.js"></script>
+<script src="num.js"></script>
+</body>
+</html>

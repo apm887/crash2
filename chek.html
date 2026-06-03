@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="prac.css">
+    <link rel="stylesheet" href="chec.css">
+<title>Онлайн оценка</title>
+</head>
+<body>
+    <script src="img.js"></script>
+    <script src="chec.js"></script>
+    <script src="num.js"></script>
+    <header class="top">
+        <a href="index.html">
+            <img src="i (40).jpg" alt="логотип">
+            <img src="naz.png" alt="Название">
+        </a>
+        <nav class="b">
+            <input type="checkbox" id="menu" class="menu">
+            <label for="menu" class="menu_i">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="menu_l">
+                <li><a href="profile.html">Профиль</a></li>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="history.html">История сделок</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h1 class="qw">
+        Заполните анкету для расчёта цены вашего авто
+    </h1>
+    <div class="io">
+    <div class="lk">
+        <img class="preview" src="right.jpg" alt="Правый бок авто">
+        <input class="po imageInput" type="file" accept="image/*" multiple>
+        <div class="gallery gal"></div>
+        <div class="ch">
+            <img class="as" src="images.png" alt="загрузка фото">
+        </div>
+    </div>
+    <div class="lk">
+        <img class="preview" src="left.jpg" alt="Левый бок авто">
+        <input class="po imageInput" type="file" accept="image/*" multiple>
+        <div class="gallery gal"></div>
+        <div class="ch">
+            <img class="as" src="images.png" alt="загрузка фото">
+        </div>
+    </div>
+    </div>
+    <div class="io2">
+    <div class="lk2">
+        <img class="preview" src="top.jpg" alt="Перед авто">
+        <input class="po imageInput" type="file" accept="image/*" multiple>
+        <div class="gallery gal"></div>
+        <div class="ch">
+            <img class="as" src="images.png" alt="загрузка фото">
+        </div>
+    </div>
+    <div class="lk2">
+        <img class="preview" src="but.jpg" alt="Зад авто">
+        <input class="po imageInput" type="file" accept="image/*" multiple>
+        <div class="gallery gal"></div>
+        <div class="ch">
+            <img class="as" src="images.png" alt="загрузка фото">
+        </div>
+    </div>
+    <div class="lk2">
+        <img class="preview" src="up.jpg" alt="Салон спереди">
+        <input class="po imageInput" type="file" accept="image/*" multiple>
+        <div class="gallery gal"></div>
+        <div class="ch">
+            <img class="as" src="images.png" alt="загрузка фото">
+        </div>
+    </div>
+    <div class="lk2">
+        <img class="preview" src="down.jpg" alt="Салон сзади">
+        <input class="po imageInput" type="file" accept="image/*" multiple>
+        <div class="gallery gal"></div>
+        <div class="ch">
+            <img class="as" src="images.png" alt="загрузка фото">
+        </div>
+    </div>
+</div>
+<form id="carForm" novalidate>
+<div class="car-form-container">
+    <div class="car-info-fields">
+        <div class="form-group">
+            <label for="vinNumber">VIN-номер (17 знаков):</label>
+            <input type="text" id="vinNumber" class="form-input" required placeholder="XTA211000xxxxxxx" maxlength="17">
+            <span class="error">Ошибка в VIN</span>
+        </div>
+        <div class="form-group">
+            <label for="stsNumber">Серия и номер СТС:</label>
+            <input type="text" id="stsNumber" class="form-input" required placeholder="11 AA 222222" maxlength="12">
+            <span class="error">Ошибка в СТС</span>
+        </div>
+        <div class="form-group">
+            <label for="stsDate">Дата выдачи СТС:</label>
+            <input type="date" id="stsDate" class="form-input" required>
+            <span class="error">Ошибка в дате</span>
+        </div>
+    </div>
+    <div class="car-info-fields extra-fields">
+        <div class="form-group no-validation">
+            <label for="carBrandModel">Марка и модель автомобиля:</label>
+            <input type="text" id="carBrandModel" class="form-input" placeholder="Например, Lada Granta">
+        </div>
+        <div class="form-group no-validation">
+            <label for="userPhone">Номер телефона:</label>
+            <input type="tel" id="userPhone" class="form-input" required placeholder="+7 (999) 999-99-99" maxlength="18">
+        </div>
+    </div>
+</div>
+<div class="nk">
+    <button type="submit" class=" nv">Рассчитать стоимость</button>
+</div>
+</form>
+<footer>
+        <div class="pz">
+            <p>Студент: Габрелян.А.А</p>
+            <p>Телефон: +7 (905) 888-18-30</p>
+        </div>
+        <div class="clock">
+            <span id="clock-time">00:00:00</span>
+        </div>
+        <div class="vis">
+            Вы посетили наш сайт: <strong id="count">0</strong> раз(а)
+        </div>
+    </footer>
+    
+    
+<script src="clock.js"></script>
+<script src="scet.js"></script>
+</html>
